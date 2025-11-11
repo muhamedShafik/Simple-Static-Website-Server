@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.form{
+    margin-bottom: 1rem;
+    height: 3rem;
+    width: 100%;
+}
+#project:hover{
+    transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+#contact{
+    margin-left: 20rem;
+}
+.custom-icon-size{
+    font-size: 30px;
+
+}
+#link{
+    text-decoration: none;
+    color: white;
+}
+.simpol{
+    font-size: 30px;
+}
